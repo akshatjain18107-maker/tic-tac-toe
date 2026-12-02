@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #eaf7fa;
+  color: #24343a;
+}
+
+.container {
+  width: 100%;
+  max-width: 460px;
+  padding: 32px 28px;
+  text-align: center;
+  background-color: #ffffff;
+  border: 1px solid #d8e9ed;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(35, 75, 85, 0.10);
+}
+
+h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.subtitle {
+  margin: 9px 0 22px;
+  color: #64777d;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.status {
+  min-height: 44px;
+  margin: 0 0 18px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  background-color: #f0f8fa;
+  color: #176b78;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  width: 100%;
+  max-width: 340px;
+  margin: 0 auto;
+}
+
+.btn {
+  width: 100%;
+  aspect-ratio: 1;
+  border: 1px solid #d5e3e7;
+  border-radius: 9px;
+  background-color: #f8fcfd;
+  color: #26383e;
+  font-size: clamp(38px, 9vw, 52px);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: #edf8fa;
+  border-color: #9bcbd3;
+}
+
+.btn:disabled {
+  cursor: default;
+}
+
+.btn.o {
+  color: #087f8c;
+}
+
+.btn.x {
+  color: #c56b25;
+}
+
+.btn.win {
+  background-color: #e2f3e7;
+  border-color: #86bd94;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.control-btn {
+  padding: 11px 20px;
+  border: 1px solid #087f8c;
+  border-radius: 7px;
+  background-color: #087f8c;
+  color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.control-btn:hover:not(:disabled) {
+  background-color: #066b76;
+}
+
+.control-btn.secondary {
+  border-color: #cbd9dd;
+  background-color: #ffffff;
+  color: #34474d;
+}
+
+.control-btn.secondary:hover {
+  background-color: #f3f8f9;
+}
+
+.control-btn:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+button:focus-visible {
+  outline: 3px solid #f0a34a;
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 16px;
+  }
+
+  .container {
+    padding: 26px 18px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}

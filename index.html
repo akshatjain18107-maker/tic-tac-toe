@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A simple two-player Tic Tac Toe game." />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Tic Tac Toe</h1>
+    <p class="subtitle">Two players. Take turns and get three in a row.</p>
+
+    <p id="status" class="status" aria-live="polite">
+      Press Start Game to begin.
+    </p>
+
+    <div class="board" aria-label="Tic Tac Toe board">
+      <button class="btn" type="button" aria-label="Cell 1" disabled></button>
+      <button class="btn" type="button" aria-label="Cell 2" disabled></button>
+      <button class="btn" type="button" aria-label="Cell 3" disabled></button>
+      <button class="btn" type="button" aria-label="Cell 4" disabled></button>
+      <button class="btn" type="button" aria-label="Cell 5" disabled></button>
+      <button class="btn" type="button" aria-label="Cell 6" disabled></button>
+      <button class="btn" type="button" aria-label="Cell 7" disabled></button>
+      <button class="btn" type="button" aria-label="Cell 8" disabled></button>
+      <button class="btn" type="button" aria-label="Cell 9" disabled></button>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn" class="control-btn" type="button">Start Game</button>
+      <button id="restartBtn" class="control-btn secondary" type="button">Restart Game</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
