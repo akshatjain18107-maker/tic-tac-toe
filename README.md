@@ -17,4 +17,4 @@ A two-player Tic Tac Toe game made with HTML, CSS and JavaScript.
 - `style.css` – styling and layout
 - `app.js` – game logic
 
-
+# Play Now - https://akshatjain18107-maker.github.io/tic-tac-toe/
