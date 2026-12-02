@@ -17,10 +17,4 @@ A two-player Tic Tac Toe game made with HTML, CSS and JavaScript.
 - `style.css` – styling and layout
 - `app.js` – game logic
 
-## Publish with GitHub Pages
 
-1. Create a GitHub repository and upload these files to the repository's main folder.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the `main` branch and `/ (root)`, then save.
-5. Open the link shown in the Pages section once the site is published.
